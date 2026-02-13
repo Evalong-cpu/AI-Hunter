@@ -1,0 +1,242 @@
+{
+    "root": {
+        "data": {
+            "id": "root",
+            "created": 1770891183,
+            "text": "AI Interview Mentor"
+        },
+        "children": [
+            {
+                "data": {
+                    "text": "Business & Strategy",
+                    "id": "cat_Business & Strategy"
+                },
+                "children": [
+                    {
+                        "data": {
+                            "text": "Talent Business Loop",
+                            "id": "item_Talent Business Loop"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "AI Headhunter Loop",
+                            "id": "item_AI Headhunter Loop"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Target Company Loop",
+                            "id": "item_Target Company Loop"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Strategic Negotiation",
+                            "id": "item_Strategic Negotiation"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Career Velocity",
+                            "id": "item_Career Velocity"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "JD Match",
+                            "id": "item_JD Match"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Startup Launch Plan",
+                            "id": "item_Startup Launch Plan"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "JD BS Detector",
+                            "id": "item_JD BS Detector"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Resume Roast",
+                            "id": "item_Resume Roast"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Career Fortune",
+                            "id": "item_Career Fortune"
+                        },
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "data": {
+                    "text": "Deep Tech & Systems",
+                    "id": "cat_Deep Tech & Systems"
+                },
+                "children": [
+                    {
+                        "data": {
+                            "text": "Algo-System Design",
+                            "id": "item_Algo-System Design"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Deep Optimization",
+                            "id": "item_Deep Optimization"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Polyglot Architecture",
+                            "id": "item_Polyglot Architecture"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "IaC & CI/CD",
+                            "id": "item_IaC & CI/CD"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Microservices Resilience",
+                            "id": "item_Microservices Resilience"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Algo Thinking",
+                            "id": "item_Algo Thinking"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Go Concurrency",
+                            "id": "item_Go Concurrency"
+                        },
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "data": {
+                    "text": "Enterprise & Production",
+                    "id": "cat_Enterprise & Production"
+                },
+                "children": [
+                    {
+                        "data": {
+                            "text": "Enterprise App Loop",
+                            "id": "item_Enterprise App Loop"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Software Delivery",
+                            "id": "item_Software Delivery"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Production Issue",
+                            "id": "item_Production Issue"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Coding Velocity",
+                            "id": "item_Coding Velocity"
+                        },
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "data": {
+                    "text": "Foundation & Drill",
+                    "id": "cat_Foundation & Drill"
+                },
+                "children": [
+                    {
+                        "data": {
+                            "text": "Study Mode",
+                            "id": "item_Study Mode"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Mock Interview",
+                            "id": "item_Mock Interview"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Component Drill",
+                            "id": "item_Component Drill"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Full Stack Integration",
+                            "id": "item_Full Stack Integration"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Pattern Drill",
+                            "id": "item_Pattern Drill"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Templates",
+                            "id": "item_Templates"
+                        },
+                        "children": []
+                    },
+                    {
+                        "data": {
+                            "text": "Roadmaps",
+                            "id": "item_Roadmaps"
+                        },
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    },
+    "template": "default",
+    "theme": "fresh-blue",
+    "version": "1.4.43"
+}
